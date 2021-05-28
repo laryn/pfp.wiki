@@ -1,0 +1,1 @@
+The **Embed** type provides a simple text area with the default format set to "Raw HTML" so users can paste in embed code from elsewhere without having to deal with the WYSIWYG editor.
