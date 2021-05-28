@@ -1,0 +1,1 @@
+The **Text** type provides an optional section title, a text area (with Filtered HTML as default), and a Settings group that allows you to specify how many columns the text area should display in. This setting controls some basic CSS that uses the `columns` CSS option.
